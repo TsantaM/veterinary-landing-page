@@ -10,12 +10,18 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --yellow-secondary: #eaae00;
+  --yellow-primary: #ffc400;
+  --blue: #00bfcb;
+  --text: #2d2f42;
+  --background-secondary: #313131;
+  --text-secondary: #2d2f42
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: #0a0a0a;
   }
 }
 
